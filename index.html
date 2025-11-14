@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAV LTDA</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="input.css">
+</head>
+<body>
+    <header>
+
+        
+
+        <div style="background: -webkit-linear-gradient(90deg, #ababab,#d0d0d0,#c6c6c6);background: linear-gradient(90deg, #ababab,#d0d0d0,#c6c6c6);" class="w-full flex p-4 bg-gray-400 justify-between shadow-md shadow-zinc-800 fixed z-50 top-0">
+            <div class="flex space-x-2 items-center">
+                <img src="../imagens/gear.png" alt="Logotipo engrenagem" class="w-10 animate-spin">
+                <h1 class="text-xl font-bold">JAV</h1>
+            </div>
+            
+            <nav class="hidden md:block" > 
+                <ul class="flex space-x-4 items-center text-white">
+                    <li class="hover:cursor-pointer">Inicio</li>
+                    <li class="hover:cursor-pointer">Sobre</li>
+                    <li class="hover:cursor-pointer">Serviços</li>
+                    <li class="hover:cursor-pointer">Contato</li>
+                </ul>
+                
+            </nav>
+            <div class="menu" onclick="abrirMenu() ">
+                <img src="../imagens/menus.png" alt="icone de menu" class="w-8">
+                <div>
+                    <a href="">Ínicio</a>
+                </div>
+                <div>
+                    <a href="">Sobre</a>
+                </div>
+                <div>
+                    <a href="">Contato</a>
+                </div>
+                <div>
+                    <a href="">Serviços</a>
+                </div>
+            </div>
+        </div>
+    
+    </header>
+    
+
+    <!--Conteúdo  principal-->
+
+    <main class="p-4 md:p-10 pt-36" style="background-image: url(../imagens/pexels-alexrosamello-295505.jpg)" >
+
+        <section>
+            <div>
+                <h2 class="text-amber-100 text-2xl md:text-3xl text-center animate-flutuar">
+                    Montagem e Manutenção industrial de excelência
+                </h2>
+                <p class="text-center text-amber-100 pt-4 px-2">Soluções completas em montagem industrial, manutenção preventiva e corretiva com tecnologia de ponta e equipes especializadas</p>
+                <div class="flex flex-col sm:flex-row p-4 md:p-8 justify-center space-y-4 sm:space-y-0 sm:space-x-4 ">
+                    <button class="bg-amber-400 hover:cursor-pointer rounded-3xl py-2 px-4 text-amber-100 font-semibold">
+                        <a href="https://wa.me/19999950764?text=Olá JAV, eu gostaria de solicitar um Orçamento" target="_blank">
+                        Quero Fazer um Orçamento!
+                        </a>
+                    </button>
+                    <button class="rounded-3xl border-white text-amber-100 border-2 py-2 px-4 hover:cursor-pointer">
+                        Nossos serviços
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <div class="  opacity-90 w-full p-4 md:p-10 rounded-3xl mt-10" style="background: -webkit-linear-gradient(179deg, #bdbdbd,#dedede,#ffffff);background: linear-gradient(179deg, #bdbdbd,#dedede,#ffffff);">
+            <div class="max-w-7xl mx-auto">
+                <h3 class="text-center text-2xl md:text-3xl font-bold">Nossos Serviços</h3>
+                <p class="text-center text-gray-600 mb-8 px-2">
+                    Oferecemos soluções completas para sua indústria com qualidade e eficiência comprovadas
+                </p>
+                
+                <section class="flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6 max-w-7xl mx-auto p-5">
+                    <!--Setas de navegação-->
+                    
+                    <div class="bg-blue-700 p-6 md:p-8 flex flex-col items-center w-full md:w-1/3 rounded-xl shadow-lg text-left opacity-80 border-2 "> 
+                        <img src="../imagens/fixing.png" alt="ícone de uma chave inglesa" class="w-12 h-12 block mx-auto mb-4">
+                        <p class="text-xl font-semibold mb-2">Montagem Industrial</p>
+                        <p class="text-gray-700 text-sm mb-4">Montagem completa de equipamentos industriais, linhas de produção e estruturas metálicas com precisão técnica</p>
+                        <ul class="list-none space-y-2 w-full">
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Equipamento de grande porte</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Linhas de produção automatizadas</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Estruturas metálicas</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-600  opacity-80 p-6 md:p-8 flex flex-col items-center w-full md:w-1/3 rounded-xl shadow-lg text-left border-2">
+                        <img src="../imagens/predictive.png " alt="Ícone manutenção preventiva" class="w-12 h-12 block mx-auto mb-4">
+                        <p class="text-xl font-semibold mb-2" >Manutenção preventiva</p>
+                        <p class="text-gray-700 text-sm mb-4">Programas de manutenção preventiva para garantir máxima eficiência e reduzir paradas não programadas</p>
+                        <ul class="list-none space-y-2 w-full">
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Inspeções programadas</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Análise preditiva</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Relatórios detalhados</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-amber-300 p-6 md:p-8 flex flex-col items-center w-full md:w-1/3 rounded-xl shadow-lg text-left border">
+                        <img src="../imagens/corrective.png" alt="Ícone manutenção corretiva" class="w-12 h-12 block mx-auto mb-4">
+                        <p class="text-xl font-semibold mb-2">Manutenção corretiva</p>
+                        <p class="text-gray-700 text-sm mb-4">Atendimento emergencial 24h para reparos urgentes e minimização de tempo de parada de produção</p>
+                        <ul class="list-none space-y-2 w-full">
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Atendimento 24/7</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Reparos rápidos</p>
+                            </li>
+                            <li class="flex items-start space-x-2">
+                                <span class="text-red-600 font-bold mt-1">✓</span>
+                                <p>Minimização de paradas</p>
+                            </li>
+                        </ul>
+
+                        
+                    </div>
+
+                    <img src="../imagens/seta.png" alt="Seta de navegação" class="w-8 h-8 hover:cursor-pointer">
+                    
+                    
+                </section> 
+
+            </div>
+        </div>
+        
+        </main>
+    
+    <section class=" p-4 md:p-10 mt-10" style="background: -webkit-linear-gradient(180deg, #050505,#363636,#808080,#c7c7c7);background: linear-gradient(180deg, #050505,#363636,#808080,#c7c7c7);"> <p class="text-white text-center text-xl md:text-2xl font-bold">Entre em Contato</p>
+
+        <div class="max-w-6xl mx-auto mt-8 flex flex-col md:flex-row md:justify-between md:items-start items-center space-y-6 md:space-y-0">
+
+            <div class="space-y-6 text-white text-lg">
+                <div class="flex items-center space-x-4">
+                    <img src="../imagens/call.png" class="w-8" alt="Ícone de telefone">
+                    <p>(19)99995-0764</p>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <img src="../imagens/email.png" class="w-8" alt="Ícone de e-mail">
+                    <p>javltda@gmail.com</p>
+                </div>
+
+                <div class="flex space-x-2 items-center ml-15 mt-15">
+                <img src="../imagens/gear (1).png" alt="Logotipo engrenagem" class="w-20 animate-spin">
+            </div>
+            </div>
+
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59042.87078286503!2d-46.94617605!3d-22.34685305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c85a6407e30b8f%3A0xc35136af8ca26d9b!2zTW9naSBHdWHDp3UsIFNQ!5e0!3m2!1spt-BR!2sbr!4v1763084535607!5m2!1spt-BR!2sbr"
+                width="100%"
+                height="200"
+                class="rounded-3xl shadow-xl border-2 border-white md:w-[450px] md:h-[280px] "
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+    </section>
+    
+    <a href="https://wa.me/5519999950764?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+       target="_blank"
+       class="fixed bottom-4 right-4 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-colors duration-300 z-50">
+        <img src="../imagens/whatsapp-svgrepo-com.svg" alt="Ícone do WhatsApp" class="w-8">
+    </a>
+    
+    <footer class="bg-gray-400 p-4">
+        <div>
+            <p class="text-center text-white font-bold text-sm">
+                © Todos os direitos reservados. JAV 2026
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="jav.js"></script>
+</body>
+</html>
